@@ -35,6 +35,10 @@ npm run reset-project
 
 This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
 
+## Roadmap
+
+For feature ideas and the project roadmap, please check [IDEAS.md](./IDEAS.md) (in Spanish).
+
 ## Learn more
 
 To learn more about developing your project with Expo, look at the following resources:
